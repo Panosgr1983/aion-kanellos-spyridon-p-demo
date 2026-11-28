@@ -1,296 +1,632 @@
 <!doctype html>
 <html lang="el"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - Παθολόγος στο Γαλάτσι</title>
-<meta name="description" content="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π., Παθολόγος - Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι. ">
-<meta name="theme-color" content="#171226">
-<meta property="og:title" content="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - Παθολόγος">
-<meta property="og:description" content="Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. — Παθολόγος</title>
+<meta name="description" content="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π., Παθολόγος. Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι.">
+<meta name="theme-color" content="hsl(202 16% 19%)">
+<meta property="og:title" content="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. — Παθολόγος">
+<meta property="og:description" content="Παθολόγος στο Γαλάτσι. Επικοινωνήστε για πληροφορίες και ραντεβού.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236d28d9'/><text x='32' y='44' font-size='30' text-anchor='middle' fill='%23fbfaff' font-family='serif'>Κ</text></svg>">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π.","address":{"@type":"PostalAddress","streetAddress":"Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι","addressLocality":"Γαλάτσι","addressCountry":"GR"}","telephone":"","url":""}</script>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230D9488'/><text x='32' y='45' font-size='30' text-anchor='middle' fill='%23FFFFFF' font-family='serif'>Κ</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π.","medicalSpecialty":"Παθολόγος","address":{"@type":"PostalAddress","streetAddress":"Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι","addressCountry":"GR"}}</script>
 <style>
-:root{--ink:#171226;--paper:#fbfaff;--accent:#6d28d9;--accent2:#4c1d95;--soft:#efe9fb;--line:color-mix(in srgb,var(--ink) 14%,transparent);--r:22px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Outfit', system-ui, sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* ═══════════ PREMIUM REFERENCE LAYER ═══════════ */
+:root{
+  --r-sm:4px; --r-md:8px; --r-lg:14px; --r-xl:20px; --r-2xl:26px; --r-pill:999px;
+  /* Σκιές δύο επιπέδων — από rodis: κοντινή καθαρή + μακρινή χρωματισμένη */
+  --sh-1:0 1px 2px color-mix(in srgb,var(--ink) 6%,transparent),0 6px 18px -10px color-mix(in srgb,var(--ink) 22%,transparent);
+  --sh-2:0 2px 6px color-mix(in srgb,var(--ink) 7%,transparent),0 24px 56px -24px color-mix(in srgb,var(--ink) 38%,transparent);
+  --sh-3:0 30px 70px -20px color-mix(in srgb,var(--accent) 32%,transparent);
+  --max:1160px;
+}
+
+/* ── Τυπογραφία: optical details ── */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body{font-feature-settings:"ss01","cv11","kern","liga";line-height:1.72}
+h1,h2,h3,h4{letter-spacing:-0.015em;text-wrap:balance;font-weight:500}
+
+/* ΑΝΤΙΘΕΣΗ ΚΛΙΜΑΚΑΣ: τεράστιο display vs μικρο-ετικέτα. Αυτό κάνει τη διαφορά. */
+h1{
+  font-size:clamp(2.9rem,7.2vw,5.6rem);
+  line-height:0.98;
+  letter-spacing:-0.035em;
+  font-weight:400;
+  font-feature-settings:"dlig","kern";
+}
+h2{font-size:clamp(1.9rem,3.8vw,3rem);line-height:1.08;letter-spacing:-0.022em;font-weight:400}
+h3{line-height:1.22;font-weight:500}
+p{text-wrap:pretty;max-width:66ch}
+
+/* Σερίφ italic για έμφαση μέσα στον τίτλο — editorial κίνηση */
+em,.accent-serif,h1 em{
+  font-family:var(--disp,Georgia),serif;font-style:italic;font-weight:400;letter-spacing:-0.012em;
+}
+
+/* Eyebrow: 0.75rem / 500 / 0.22em / uppercase — από papargyri */
+.kicker,.eyebrow,.sub,.kind,.col-h{
+  font-size:0.7rem;font-weight:500;letter-spacing:0.26em;text-transform:uppercase;
+  color:var(--accent);opacity:.9;
+}
+
+/* ── Κουμπιά: pill ή radius-lg, σκιά, micro-interaction ── */
+.btn,.btn-solid,.btn-ghost{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  padding:0.86em 1.7em;border-radius:var(--r-pill);
+  font-size:0.92rem;font-weight:500;letter-spacing:0.005em;
+  transition:transform .32s cubic-bezier(.2,.8,.2,1),box-shadow .32s,background .3s,color .3s,border-color .3s;
+  will-change:transform;
+}
+.btn-solid{background:var(--accent);color:var(--paper);box-shadow:var(--sh-1)}
+.btn-solid:hover{transform:translateY(-2px);box-shadow:var(--sh-2)}
+.btn-ghost{border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+
+/* ── Κάρτες: hairline + σκιά, ΟΧΙ βαριά περιγράμματα ── */
+.card,.svc,.mini,.tl,.quote{
+  background:var(--paper);
+  border:1px solid color-mix(in srgb,var(--ink) 8%,transparent);
+  border-radius:var(--r-xl);
+  box-shadow:var(--sh-1);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s;
+}
+.card:hover,.svc:hover,.mini:hover{transform:translateY(-3px);box-shadow:var(--sh-2);border-color:color-mix(in srgb,var(--accent) 22%,transparent)}
+
+/* ── Φωτογραφίες: κάδρο, σκιά, ζεστή επεξεργασία ── */
+img{border-radius:var(--r-lg)}
+figure,figure img{border-radius:var(--r-xl);overflow:hidden}
+.stat .pic,.heroimg,.split-img,.pic{box-shadow:var(--sh-2);border-radius:var(--r-2xl);overflow:hidden}
+.cover,.bleed{box-shadow:inset 0 -80px 120px -60px color-mix(in srgb,var(--ink) 70%,transparent)}
+.g-item{border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sh-1);transition:transform .4s,box-shadow .4s}
+.g-item:hover{box-shadow:var(--sh-2);transform:translateY(-2px)}
+.gallery{gap:10px}
+
+/* ── Ενότητες: γενναιόδωρη ανάσα (+35% έναντι πριν) ── */
+section{padding-block:clamp(80px,10vw,148px)}
+section.tight{padding-block:clamp(48px,6vw,84px)}
+.wrap{max-width:var(--max);padding-inline:clamp(1.5rem,5vw,3rem);margin-inline:auto}
+
+/* Αέρας μέσα στις λίστες/γραμμές — η πυκνότητα σκοτώνει την αίσθηση */
+.row{padding-block:clamp(26px,3vw,38px) !important}
+.trow{padding-block:clamp(18px,2vw,26px) !important}
+.witem{padding-block:clamp(26px,3vw,36px) !important}
+.services p,.svc p,.mini p{line-height:1.68}
+
+/* ── Φωτογραφίες: ενιαίο color grade — μοιάζουν να ανήκουν μαζί ── */
+img{filter:saturate(0.92) contrast(1.04) brightness(1.01)}
+.stat .pic img,.heroimg img,.split-img img,.pic img,.cover img,.bleed img{
+  filter:saturate(0.94) contrast(1.05) brightness(1.02);
+}
+.g-item img,.mosaic img,.tile img{filter:saturate(0.9) contrast(1.06)}
+
+/* ── Διαχωριστικά: λεπτά, με αέρα ── */
+hr,.rule{height:1px;border:0;background:color-mix(in srgb,var(--ink) 9%,transparent);margin-block:0}
+
+/* ── Ζώνη στοιχείων ── */
+.idbar{border-top:1px solid color-mix(in srgb,var(--ink) 9%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+.idbar div{border-color:color-mix(in srgb,var(--ink) 9%,transparent)}
+.idbar b{font-size:0.7rem;letter-spacing:0.2em;color:var(--accent);opacity:.85}
+
+/* ── Μαρκίζα: καθαρή, με fade στα άκρα ── */
+.marquee{
+  border-top:1px solid color-mix(in srgb,var(--ink) 9%,transparent);
+  border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent);
+  padding-block:16px;background:color-mix(in srgb,var(--soft) 60%,var(--paper));
+  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+}
+.marquee-track{font-size:0.72rem;letter-spacing:0.22em;font-weight:500;gap:52px}
+
+/* ── Counters: ήσυχοι, τυπογραφικοί ── */
+.counters{border-radius:var(--r-xl);overflow:hidden;border:1px solid color-mix(in srgb,var(--ink) 8%,transparent);box-shadow:var(--sh-1)}
+.counter b{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-0.03em;font-weight:400}
+.counter span{font-size:0.68rem;letter-spacing:0.2em;opacity:.65}
+
+/* ── Μαρτυρίες: χωρίς κουτί, με ραφινάτο εισαγωγικό ── */
+.quote{border-top:1px solid color-mix(in srgb,var(--ink) 9%,transparent);border-inline:0;border-bottom:0;border-radius:0;box-shadow:none;background:transparent}
+.quote blockquote{font-size:1.1rem;line-height:1.55;letter-spacing:-0.008em}
+.quote blockquote::before{content:'\201C';font-family:var(--disp,Georgia),serif;font-size:2.6rem;line-height:0;position:relative;top:.35em;margin-right:.08em;color:var(--accent);opacity:.55}
+
+/* ── FAQ: καθαρό accordion ── */
+details{border-top:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+details:last-of-type{border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+summary{padding-block:18px;cursor:pointer;font-size:1.02rem}
+summary::after{color:var(--accent);font-size:1.15rem;font-weight:300}
+details p{padding-bottom:18px;max-width:66ch}
+
+/* ── Focus & επιλογή κειμένου: λεπτομέρειες που νιώθονται ── */
+::selection{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-sm)}
+
+/* ── Scrollbar διακριτικό (desktop) ── */
+@media(min-width:900px){
+  *{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 20%,transparent) transparent}
+}
+
+/* ── Mobile: ροή και ανάσα ── */
+@media(max-width:700px){
+  h1{font-size:clamp(2.1rem,9vw,2.9rem)}
+  section{padding-block:48px}
+  .btn,.btn-solid,.btn-ghost{padding:0.82em 1.5em}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .card:hover,.svc:hover,.mini:hover,.btn-solid:hover,.g-item:hover{transform:none}
+}
+
+:root{--ink:hsl(202 16% 19%);--paper:hsl(197 96% 95%);--accent:hsl(192 36% 35%);--accent2:hsl(208 44% 48%);--soft:hsl(197 24% 92%);--disp:Marcellus;--body:DM Sans}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body),system-ui,sans-serif;line-height:1.72;overflow-x:hidden}
 img{display:block;max-width:100%}
-.wrap{width:min(1180px,90vw);margin:0 auto}
-h1,h2,h3,h4{font-family:'Cormorant Garamond', Georgia, serif;line-height:1.06;letter-spacing:-.02em;margin:0}
-h1{font-size:clamp(2.4rem,5.6vw,4.6rem);font-weight:400}h1.long{font-size:clamp(2rem,4.4vw,3.5rem)}
-h2{font-size:clamp(1.9rem,4vw,3.1rem);font-weight:400}
-h3{font-size:1.12rem;letter-spacing:0}
-p{margin:0}
-.kicker{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600}
-header{position:fixed;inset:0 0 auto;z-index:60;background:var(--paper);border-bottom:1px solid transparent;box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 8%,transparent)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.wordmark{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond', Georgia, serif;font-size:1.15rem;text-decoration:none}
-.wm{width:38px;height:38px;border-radius:10px;background:var(--accent);color:var(--paper);display:grid;place-items:center;font-size:1.05rem}
-.nav-links{display:flex;gap:22px;font-size:.9rem}
-.nav-links a{text-decoration:none;color:color-mix(in srgb,var(--ink) 76%,transparent)}
-.tel{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);text-decoration:none;padding:11px 18px;border-radius:999px;font-size:.9rem;font-weight:500;white-space:nowrap}
-.nav-actions{display:flex;align-items:center;gap:10px}
-.burger{display:none;width:42px;height:42px;border:1px solid var(--line);background:transparent;border-radius:10px;cursor:pointer;padding:0;position:relative;align-items:center;justify-content:center}
-.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:1.5px;background:var(--ink);content:'';position:absolute;transition:transform .3s ease,opacity .2s ease}
-.burger span::before{top:-6px}.burger span::after{top:6px}
-.burger[aria-expanded="true"] span{background:transparent}
-.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
-.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
-.mobile-drawer{position:fixed;inset:68px 0 auto;z-index:59;background:var(--paper);border-bottom:1px solid var(--line);display:none;flex-direction:column;padding:10px 5vw 26px;gap:2px;box-shadow:0 18px 40px color-mix(in srgb,var(--ink) 12%,transparent)}
-.mobile-drawer.on{display:flex}
-.mobile-drawer a{text-decoration:none;color:var(--ink);padding:14px 0;border-bottom:1px solid var(--line);font-size:1rem}
-.mobile-drawer a:last-child{border-bottom:0}
-@media(max-width:820px){.nav-links{display:none}.burger{display:flex}}
-.hero{position:relative;height:84vh;min-height:560px;display:grid;align-items:end;overflow:hidden;color:var(--paper)}
-.slide{position:absolute;inset:0;opacity:0;transform:scale(1.04);transition:opacity 1.1s ease,transform 7s linear}
-.slide.on{opacity:1;transform:scale(1)}
-.slide img{width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.02)}
-.scrim{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--ink) 92%,transparent) 0%,color-mix(in srgb,var(--ink) 62%,transparent) 46%,color-mix(in srgb,var(--ink) 12%,transparent) 100%),linear-gradient(0deg,var(--ink) 0%,transparent 42%)}
-.hero-in{position:relative;z-index:2;padding-bottom:56px;width:100%}
-.hero h1{max-width:15ch;margin:14px 0 18px}
-.hero .lead{max-width:46ch;color:color-mix(in srgb,var(--paper) 82%,transparent);font-size:1.02rem}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.25s}
-.btn.solid{background:var(--accent);color:var(--paper)}
-.btn.line{border-color:color-mix(in srgb,var(--paper) 40%,transparent);color:var(--paper)}
-.btn:hover{transform:translateY(-4px)}
-.dots{position:absolute;right:max(5vw,24px);bottom:26px;display:flex;gap:8px;z-index:3}
-.dots button{width:38px;height:2px;background:rgba(255,255,255,.30);border:0;padding:0;cursor:pointer}
-.dots button.on{background:#fff}
-.marquee{border-block:1px solid var(--line);overflow:hidden;background:var(--soft)}
-.marquee-track{display:flex;gap:28px;width:max-content;padding:14px 0;animation:mq 26s linear infinite;font-family:'Cormorant Garamond', Georgia, serif;font-size:1rem;color:color-mix(in srgb,var(--ink) 88%,transparent)}
-.marquee-track i{color:var(--accent);font-style:normal}
+h1,h2,h3,h4{font-family:var(--disp),Georgia,serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1.03;letter-spacing:-.028em;font-weight:400}
+h2{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.12;letter-spacing:-.02em;font-weight:400}
+h3{font-size:1.06rem;line-height:1.3;font-weight:500}
+p{margin:0;text-wrap:pretty}
+.container{width:min(1240px,92vw);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+.eyebrow::before{content:'';width:22px;height:1px;background:currentColor;opacity:.6}
+.lead{font-size:1.05rem;color:color-mix(in srgb,var(--ink) 70%,transparent);max-width:54ch}
+.it{font-family:var(--disp),Georgia,serif;font-style:italic;font-weight:400}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:90;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--ink) 7%,transparent);transition:box-shadow .3s}
+.nav.scrolled{box-shadow:0 4px 24px -16px color-mix(in srgb,var(--ink) 40%,transparent)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+.brand{font-family:var(--disp),serif;font-size:1.08rem;color:var(--ink);text-decoration:none}
+.nav-links{display:flex;gap:26px;font-size:.86rem}
+.nav-links a{color:color-mix(in srgb,var(--ink) 70%,transparent);text-decoration:none;position:relative;padding-bottom:3px;transition:color .25s}
+.nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--paper);text-decoration:none;padding:11px 20px;border-radius:999px;font-size:.85rem;font-weight:500;box-shadow:var(--sh-1)}
+.burger{display:none;width:44px;height:44px;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:none;border-radius:12px;cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{display:block;width:17px;height:1.5px;background:var(--ink);content:'';position:absolute;left:8px;transition:transform .3s,opacity .2s}
+.burger span{top:21px}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+@media(max-width:900px){.nav-links,.nav-cta{display:none}.burger{display:block}}
+
+/* HERO */
+.hero{padding:clamp(40px,5vw,80px) 0 clamp(56px,7vw,110px);position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;pointer-events:none;opacity:.55;background:radial-gradient(ellipse 60% 50% at 78% 30%,color-mix(in srgb,var(--soft) 92%,transparent),transparent 70%)}
+.hero-in{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative}
+.hero h1{margin-bottom:24px}
+.hero .lead{margin-bottom:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.88em 1.8em;border-radius:999px;font-size:.92rem;font-weight:500;text-decoration:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background .3s,color .3s,border-color .3s}
+.btn-solid{background:var(--accent);color:var(--paper);box-shadow:var(--sh-1)}
+.btn-solid:hover{transform:translateY(-2px);box-shadow:var(--sh-3)}
+.btn-ghost{border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-media{position:relative;border-radius:var(--r-2xl);overflow:hidden;box-shadow:var(--sh-2);aspect-ratio:4/5;max-height:620px}
+.hero-media img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.hero-media::after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent);border-radius:inherit;pointer-events:none}
+.hero-badge{position:absolute;left:18px;bottom:18px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);border-radius:var(--r-lg);padding:12px 16px;font-size:.76rem;box-shadow:var(--sh-1);display:flex;align-items:center;gap:9px}
+.hero-badge svg{width:16px;height:16px;color:var(--accent);flex:0 0 16px}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr}.hero-media{aspect-ratio:16/10;order:-1;max-height:340px}}
+
+/* MARQUEE */
+.marquee{overflow:hidden;padding:15px 0;border-top:1px solid color-mix(in srgb,var(--ink) 8%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 8%,transparent);background:color-mix(in srgb,var(--soft) 65%,var(--paper));mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.marquee-track{display:flex;gap:52px;white-space:nowrap;animation:mq 40s linear infinite;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:color-mix(in srgb,var(--ink) 55%,transparent)}
+.marquee-track i{font-style:normal;color:var(--accent2)}
 @keyframes mq{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}.stagger>*{opacity:1!important;transform:none!important;transition:none!important}}
-section{padding:88px 0}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-/* stagger 80ms — children fade in sequentially */
-.stagger>*{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,.61,.36,1),transform .6s cubic-bezier(.22,.61,.36,1)}
-.stagger.in>*{opacity:1;transform:none}
-.stagger.in>*:nth-child(1){transition-delay:0ms}
-.stagger.in>*:nth-child(2){transition-delay:80ms}
-.stagger.in>*:nth-child(3){transition-delay:160ms}
-.stagger.in>*:nth-child(4){transition-delay:240ms}
-.stagger.in>*:nth-child(5){transition-delay:320ms}
-.stagger.in>*:nth-child(6){transition-delay:400ms}
-.stagger.in>*:nth-child(7){transition-delay:480ms}
-.stagger.in>*:nth-child(8){transition-delay:560ms}
-.stagger.in>*:nth-child(9){transition-delay:640ms}
-.about{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-@media(max-width:900px){.about{grid-template-columns:1fr;gap:32px}}
-.about-media{position:relative;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}
-.about-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
-.about-media img.on{opacity:1}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:40px}
-@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
-.svc{background:var(--paper);padding:30px 26px}
-.svc-n{font-size:.72rem;color:var(--accent);letter-spacing:.16em}
-.svc h3{margin:12px 0 8px}.svc p{color:color-mix(in srgb,var(--ink) 66%,transparent);font-size:.94rem}
-.dark{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
-.dark::before{content:'';position:absolute;inset:0;background:radial-gradient(120% 90% at 12% 0%,color-mix(in srgb,var(--accent) 26%,transparent),transparent 60%)}
-.dark .wrap{position:relative}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:color-mix(in srgb,var(--paper) 16%,transparent);margin-top:40px}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
-.step{background:var(--ink);padding:26px 22px}
-.step-n{color:var(--accent);font-size:.8rem}
-.step h3{color:var(--paper);margin:10px 0 6px}
-.step p{color:color-mix(in srgb,var(--paper) 66%,transparent);font-size:.9rem}
-.tl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:color-mix(in srgb,var(--paper) 18%,transparent);margin-top:38px}
-@media(max-width:900px){.tl-grid{grid-template-columns:1fr 1fr}}
-.tl{background:var(--ink);padding:24px 20px;position:relative;overflow:hidden}
-.tl::after{content:'';position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:width .5s}
-.tl:hover::after{width:100%}
-.tl-top{display:flex;justify-content:space-between;align-items:baseline}
-.tl-h{font-family:'Cormorant Garamond', Georgia, serif;font-size:1.6rem;color:var(--accent)}
-.tl-n{font-size:.7rem;color:color-mix(in srgb,var(--paper) 45%,transparent)}
-.tl h4{color:var(--paper);margin:8px 0 6px;font-size:1rem}
-.tl p{color:color-mix(in srgb,var(--paper) 62%,transparent);font-size:.86rem}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
-.stat{border-top:1px solid var(--line);padding-top:16px}
-.stat b{display:block;font-family:'Cormorant Garamond', Georgia, serif;font-size:2.4rem;line-height:1}
-.stat span{font-size:.82rem;color:color-mix(in srgb,var(--ink) 60%,transparent)}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:36px}
-.g1{grid-column:span 2;grid-row:span 2}.g4{grid-column:span 2}
-@media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.g1,.g4{grid-column:span 2;grid-row:auto}}
-.g-item{position:relative;overflow:hidden;border:0;padding:0;background:var(--soft);cursor:zoom-in;border-radius:calc(var(--r) / 2);aspect-ratio:4/3}
-.g1 .g-item,.g1{aspect-ratio:auto}
-.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s,filter .6s;filter:saturate(.8)}
-.g-item:hover img{transform:scale(1.05);filter:saturate(1)}
-.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
-@media(max-width:900px){.quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;scrollbar-width:none}.quotes::-webkit-scrollbar{display:none}.quotes .quote{flex:0 0 88%;scroll-snap-align:center}}
-.quote{margin:0;background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.quote blockquote{margin:0;font-family:'Cormorant Garamond', Georgia, serif;font-size:1.12rem;line-height:1.45}
-.quote figcaption{margin-top:14px;font-size:.82rem;color:color-mix(in srgb,var(--ink) 58%,transparent)}
-.demo-note{font-size:.75rem;color:color-mix(in srgb,var(--ink) 55%,transparent);margin-top:14px}
-.faq{max-width:760px;margin-top:30px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::after{content:'+';color:var(--accent)}
-details[open] summary::after{content:'-'}
-details p{margin-top:10px;color:color-mix(in srgb,var(--ink) 70%,transparent);font-size:.95rem}
-.contact{background:var(--ink);color:var(--paper)}
-.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:32px}
-@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
-form{display:grid;gap:12px}
-label{font-size:.82rem;color:color-mix(in srgb,var(--paper) 75%,transparent)}
-input,textarea{width:100%;padding:13px;border-radius:10px;border:1px solid color-mix(in srgb,var(--paper) 26%,transparent);background:color-mix(in srgb,var(--paper) 6%,transparent);color:var(--paper);font:inherit}
-button.send{padding:14px;border-radius:10px;border:0;background:var(--accent);color:var(--paper);font-weight:700;font:inherit;cursor:pointer}
-.map{border-radius:var(--r);overflow:hidden;border:1px solid color-mix(in srgb,var(--paper) 18%,transparent);min-height:320px}
-.map iframe{width:100%;height:100%;min-height:320px;border:0;filter:grayscale(.35) contrast(1.05)}
-footer{padding:40px 0;border-top:1px solid var(--line);font-size:.84rem;color:color-mix(in srgb,var(--ink) 62%,transparent)}
-.frow{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.callbar{position:fixed;bottom:0;left:0;right:0;z-index:70;display:none;background:var(--accent);color:var(--paper);text-align:center;padding:14px;text-decoration:none;font-weight:600}
-@media(max-width:820px){.callbar{display:block}body{padding-bottom:52px}}
-.lb{position:fixed;inset:0;background:color-mix(in srgb,var(--ink) 92%,transparent);display:none;place-items:center;z-index:90;padding:24px}
-.lb.on{display:grid}
-.lb img{max-height:86vh;max-width:92vw;border-radius:8px}
-.lb button{position:absolute;top:18px;right:22px;background:none;border:0;color:var(--paper);font-size:2rem;cursor:pointer}
 
-/* refinement */
-body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.03;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/></filter><rect width='140' height='140' filter='url(%23n)' opacity='.55'/></svg>")}
-.wordmark{font-size:.84rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
-.wm{background:transparent;border:1px solid color-mix(in srgb,var(--accent) 70%,transparent);color:var(--accent);font-size:.92rem;border-radius:2px}
-h1{line-height:.98}
-.kicker{display:inline-flex;align-items:center;gap:12px}
-.kicker::before{content:'';width:26px;height:1px;background:var(--accent);display:inline-block}
-.marquee-track{font-size:.7rem;letter-spacing:.18em;opacity:.58;padding:8px 0}
-.svc,.step,.tl,.quote,.stat,.svc-grid,.quote{transition:background .35s ease,transform .35s ease,box-shadow .35s ease}
-.svc:hover{background:color-mix(in srgb,var(--soft) 70%,var(--paper));transform:translateY(-4px);box-shadow:0 10px 28px -18px color-mix(in srgb,var(--ink) 55%,transparent)}
-.step:hover,.tl:hover{transform:translateY(-4px)}
-.quote:hover{transform:translateY(-4px);box-shadow:0 10px 28px -18px color-mix(in srgb,var(--ink) 45%,transparent)}
-.stat:hover{transform:translateY(-4px)}
-.quote{position:relative;overflow:hidden}
-.quote::before{content:'"';position:absolute;top:-6px;left:16px;font-family:'Cormorant Garamond', Georgia, serif;font-size:4.4rem;line-height:1;color:var(--accent);opacity:.22}
-.quote blockquote{position:relative;padding-top:26px}
-.g-item::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.30),transparent 58%);opacity:0;transition:opacity .4s}
-.g-item:hover::after{opacity:1}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-.hero h1{text-shadow:0 2px 30px rgba(0,0,0,.25)}
-</style></head>
-<body>
-<header><div class="wrap nav">
-  <a class="wordmark" href="#top"><span class="wm">Κ</span>ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π.</a>
-  <nav class="nav-links"><a href="#ypiresies">Υπηρεσίες</a><a href="#proseggisi">Προσέγγιση</a><a href="#gallery">Χώρος</a><a href="#faq">Συχνές ερωτήσεις</a><a href="#epikoinonia">Επικοινωνία</a></nav>
-  <div class="nav-actions">
-    
-    <button class="burger" id="burger" aria-label="Μενού" aria-expanded="false" aria-controls="mdrawer"><span></span></button>
+/* SECTIONS */
+.sec{padding:clamp(72px,9vw,130px) 0}
+.sec-head{max-width:64ch;margin-bottom:clamp(38px,4vw,60px)}
+.sec-head h2{margin-bottom:16px}
+
+/* SERVICES */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:clamp(14px,1.6vw,22px)}
+.svc-card{background:var(--paper);border:1px solid color-mix(in srgb,var(--ink) 8%,transparent);border-radius:var(--r-xl);padding:clamp(26px,2.6vw,34px);box-shadow:var(--sh-1);transition:transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s,border-color .38s;position:relative;overflow:hidden}
+.svc-card::before{content:'';position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,var(--accent),transparent);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.svc-card:hover{transform:translateY(-4px);box-shadow:var(--sh-2);border-color:color-mix(in srgb,var(--accent) 20%,transparent)}
+.svc-card:hover::before{transform:scaleX(1)}
+.icon-disk{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 9%,var(--paper));margin-bottom:20px;transition:background .35s,transform .35s}
+.icon-disk svg{width:23px;height:23px;color:var(--accent)}
+.svc-card:hover .icon-disk{background:color-mix(in srgb,var(--accent) 15%,var(--paper));transform:scale(1.06)}
+.svc-card h3{margin-bottom:10px}
+.svc-card p{font-size:.93rem;color:color-mix(in srgb,var(--ink) 66%,transparent);line-height:1.68}
+
+/* PARALLAX BAND + SLIDER */
+.pband{position:relative;min-height:clamp(440px,60vh,620px);display:flex;align-items:center;overflow:hidden;color:#fff}
+.pband-bg{position:absolute;inset:-12% 0;background-size:cover;background-position:center;will-change:transform}
+.pband-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,color-mix(in srgb,var(--ink) 90%,transparent) 0%,color-mix(in srgb,var(--ink) 64%,transparent) 55%,color-mix(in srgb,var(--ink) 28%,transparent) 100%)}
+.pband-in{position:relative;z-index:2;padding:clamp(56px,7vw,90px) 0;width:100%}
+.pband h2{color:#fff;max-width:20ch;margin-bottom:18px}
+.pband .eyebrow{color:color-mix(in srgb,var(--paper) 82%,var(--accent2))}
+.pband p{color:color-mix(in srgb,#fff 84%,transparent);max-width:48ch;font-size:1rem}
+.slider{margin-top:38px;position:relative}
+.slider-view{overflow:hidden;border-radius:var(--r-xl);cursor:grab;user-select:none}
+.slider-view:active{cursor:grabbing}
+.slider-track{display:flex;gap:16px;transition:transform .55s cubic-bezier(.2,.8,.2,1);will-change:transform}
+.slide{flex:0 0 clamp(232px,26vw,292px);background:color-mix(in srgb,#fff 11%,transparent);backdrop-filter:blur(14px);border:1px solid color-mix(in srgb,#fff 22%,transparent);border-radius:var(--r-lg);padding:24px}
+.slide .sl-n{font-family:var(--disp),serif;font-size:.8rem;color:color-mix(in srgb,#fff 64%,transparent);display:block;margin-bottom:12px}
+.slide h3{color:#fff;font-size:1rem;margin-bottom:8px}
+.slide p{font-size:.86rem;color:color-mix(in srgb,#fff 74%,transparent);line-height:1.6}
+.slider-nav{display:flex;gap:10px;margin-top:22px;align-items:center}
+.slider-btn{width:44px;height:44px;border-radius:50%;border:1px solid color-mix(in srgb,#fff 30%,transparent);background:color-mix(in srgb,#fff 9%,transparent);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .25s,border-color .25s}
+.slider-btn:hover{background:color-mix(in srgb,#fff 20%,transparent);border-color:color-mix(in srgb,#fff 50%,transparent)}
+.slider-btn:disabled{opacity:.3;cursor:default}
+.slider-dots{display:flex;gap:7px;margin-left:8px}
+.slider-dots button{width:7px;height:7px;border-radius:999px;border:0;background:color-mix(in srgb,#fff 36%,transparent);cursor:pointer;padding:0;transition:width .3s,background .3s}
+.slider-dots button.on{width:22px;background:#fff}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(34px,5vw,74px);align-items:center}
+.about-media{position:relative}
+.about-media img{border-radius:var(--r-2xl);box-shadow:var(--sh-2);width:100%;aspect-ratio:4/5;object-fit:cover}
+.about-media::before{content:'';position:absolute;inset:auto auto -18px -18px;width:46%;height:46%;border-radius:var(--r-xl);background:color-mix(in srgb,var(--accent) 10%,var(--paper));z-index:-1}
+.about-txt h2{margin-bottom:20px}
+.checks{list-style:none;padding:0;margin:26px 0 0}
+.checks li{position:relative;padding-left:28px;margin-bottom:13px;font-size:.94rem;color:color-mix(in srgb,var(--ink) 72%,transparent)}
+.checks li::before{content:'';position:absolute;left:0;top:.45em;width:10px;height:10px;border-right:1.6px solid var(--accent);border-bottom:1.6px solid var(--accent);transform:rotate(45deg)}
+@media(max-width:900px){.about{grid-template-columns:1fr}.about-media{order:-1}.about-media img{aspect-ratio:16/10}}
+
+/* TESTIMONIALS */
+.tst{background:color-mix(in srgb,var(--soft) 55%,var(--paper))}
+.tst-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.tst-track::-webkit-scrollbar{display:none}
+.tst-card{flex:0 0 clamp(280px,34vw,400px);scroll-snap-align:start;background:var(--paper);border:1px solid color-mix(in srgb,var(--ink) 8%,transparent);border-radius:var(--r-xl);padding:clamp(24px,2.4vw,32px);box-shadow:var(--sh-1);margin:0}
+.tst-card blockquote{margin:0;font-family:var(--disp),Georgia,serif;font-size:1.08rem;line-height:1.55;color:color-mix(in srgb,var(--ink) 84%,transparent)}
+.tst-card figcaption{margin-top:16px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
+
+/* ARTICLES */
+.arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.art{background:var(--paper);border:1px solid color-mix(in srgb,var(--ink) 8%,transparent);border-radius:var(--r-xl);padding:clamp(24px,2.4vw,30px);box-shadow:var(--sh-1);transition:transform .35s,box-shadow .35s}
+.art:hover{transform:translateY(-3px);box-shadow:var(--sh-2)}
+.art .icon-disk{width:44px;height:44px;margin-bottom:16px}
+.art .icon-disk svg{width:19px;height:19px}
+.art h3{margin-bottom:8px;font-size:1rem}
+.art p{font-size:.9rem;color:color-mix(in srgb,var(--ink) 64%,transparent)}
+
+/* FAQ */
+.faqwrap{max-width:820px;margin-inline:auto}
+details{border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+details:first-of-type{border-top:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+summary{list-style:none;cursor:pointer;padding:21px 0;display:flex;justify-content:space-between;align-items:center;gap:18px;font-family:var(--disp),Georgia,serif;font-size:1.04rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--accent);font-size:1.3rem;font-weight:300;transition:transform .3s;flex:0 0 auto}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;font-size:.94rem;color:color-mix(in srgb,var(--ink) 68%,transparent);max-width:68ch}
+
+/* CTA */
+.ctasec{background:var(--ink);color:var(--paper);padding:clamp(64px,8vw,110px) 0}
+.ctasec h2{color:var(--paper);margin-bottom:16px;max-width:22ch}
+.ctasec p{color:color-mix(in srgb,var(--paper) 76%,transparent);margin-bottom:28px;max-width:50ch}
+.ctagrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,4vw,60px);align-items:center}
+.idbar{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:color-mix(in srgb,var(--paper) 16%,transparent);border-radius:var(--r-lg);overflow:hidden}
+.idbar div{background:color-mix(in srgb,var(--paper) 6%,var(--ink));padding:20px 22px}
+.idbar b{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent2);margin-bottom:7px;font-weight:500}
+.idbar span{font-size:.93rem;color:color-mix(in srgb,var(--paper) 88%,transparent)}
+@media(max-width:800px){.ctagrid{grid-template-columns:1fr}.idbar{grid-template-columns:1fr}}
+
+/* FOOTER */
+footer{padding:30px 0;border-top:1px solid color-mix(in srgb,var(--ink) 9%,transparent);font-size:.8rem;color:color-mix(in srgb,var(--ink) 58%,transparent)}
+footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--accent2);text-decoration:none}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv[data-d="1"]{transition-delay:.07s}.rv[data-d="2"]{transition-delay:.14s}
+.rv[data-d="3"]{transition-delay:.21s}.rv[data-d="4"]{transition-delay:.28s}
+
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1!important;transform:none!important}
+  .marquee-track{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head><body>
+
+<nav class="nav"><div class="container nav-in">
+  <a class="brand" href="#">ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π.</a>
+  <div class="nav-links">
+    <a href="#ypiresies">Υπηρεσίες</a>
+    <a href="#iatreio">Η επιχείρηση</a>
+    <a href="#arthra">Ενημέρωση</a>
+    <a href="#erotiseis">Ερωτήσεις</a>
   </div>
-</div></header>
-<div class="mobile-drawer" id="mdrawer">
-  <a href="#ypiresies">Υπηρεσίες</a><a href="#proseggisi">Προσέγγιση</a><a href="#gallery">Χώρος</a><a href="#faq">Συχνές ερωτήσεις</a><a href="#epikoinonia">Επικοινωνία</a>
-</div>
+  
+  <button class="burger" aria-label="Μενού" aria-expanded="false"><span></span></button>
+</div></nav>
 
-<div class="hero" id="top">
-  <div class="slide on"><img src="img/health-p01.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π." ><div class="scrim"></div></div><div class="slide "><img src="img/health-p02.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π." loading="lazy"><div class="scrim"></div></div><div class="slide "><img src="img/health-p03.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π." loading="lazy"><div class="scrim"></div></div>
-  <div class="hero-in"><div class="wrap">
-    <span class="kicker">Παθολόγος</span>
-    <h1 class="">Ιατρείο<br>στο<br>Γαλάτσι</h1>
-    <p class="lead">Ο Κανέλλος Σπυρίδων Π. είναι παθολόγος που παρέχει εξατομικευμένη ιατρική φροντίδα για όλους στο Γαλάτσι.</p>
-    <div class="hero-cta"><a class="btn line" href="#epikoinonia">Ζητήστε ραντεβού</a></div>
-  </div></div>
-  <div class="dots"><button class="on" aria-label="Διαφάνεια 1"></button><button class="" aria-label="Διαφάνεια 2"></button><button class="" aria-label="Διαφάνεια 3"></button></div>
-</div>
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-in">
+    <div>
+      <span class="eyebrow">Παθολόγος · Σαπφούς 18</span>
+      <h1>Ιατρείο στο Γαλάτσι</h1>
+      <p class="lead">Παθολόγος στο Γαλάτσι. Επικοινωνήστε για πληροφορίες και ραντεβού.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#epikoinonia">Κλείστε ραντεβού</a>
+        <a class="btn btn-ghost" href="#ypiresies">Δείτε τις υπηρεσίες</a>
+      </div>
+      <div class="trustrow"><span class="trust"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Σαπφούς 18</span><span class="trust"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8 3.4-3.4"/></svg>Παθολόγος</span></div>
+    </div>
+    <div class="hero-media">
+      <img src="img/mp-1.webp" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π." loading="eager" width="800" height="1000">
+      <span class="hero-badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8 3.4-3.4"/></svg>Παθολόγος</span>
+    </div>
+  </div>
+</header>
 
-<div class="marquee"><div class="marquee-track"><span>Εκτίμηση <i>◆</i> Παρακολούθηση <i>◆</i> Ραντεβού <i>◆</i> Ενημέρωση</span><span>Εκτίμηση <i>◆</i> Παρακολούθηση <i>◆</i> Ραντεβού <i>◆</i> Ενημέρωση</span></div></div>
+<div class="marquee"><div class="marquee-track">Εκτίμηση <i>◆</i> Παρακολούθηση <i>◆</i> Ραντεβού <i>◆</i> Ενημέρωση <i>◆</i></div></div>
 
-<section class="about-wrap"><div class="wrap about reveal">
-  <div><span class="kicker">Σχετικά</span><h2 style="margin:14px 0 18px">Η Προσέγγισή μας</h2>
-  <p style="color:color-mix(in srgb,var(--ink) 72%,transparent)">Με έμφαση στην ανθρώπινη επαφή, προσφέρουμε εξατομικευμένες ιατρικές λύσεις. Συνδυάζουμε την εμπειρία με τις σύγχρονες μεθόδους για ολοκληρωμένη φροντίδα.</p>
-  <div class="stats"><div class="stat"><b>6</b><span>Υπηρεσίες</span></div><div class="stat"><b>4</b><span>Βήματα</span></div><div class="stat"><b>1</b><span>Τηλέφωνο</span></div></div></div>
-  <div class="about-media" id="aboutMedia"><img src="img/health-p04.jpg" alt="" class="on" loading="eager"><img src="img/health-p05.jpg" alt="" class="" loading="lazy"><img src="img/health-p06.jpg" alt="" class="" loading="lazy"></div>
+<section class="sec" id="ypiresies"><div class="container">
+  <div class="sec-head rv">
+    <span class="eyebrow">Υπηρεσίες</span>
+    <h2>Αυτό που <span class="it">αναλαμβάνουμε</span> καλά.</h2>
+    <p class="lead">ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. — Παθολόγος, Σαπφούς 18, 111 46 (Αγία Ειρήνη). Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p>
+  </div>
+  <div class="svc-grid">
+    <article class="svc-card rv" data-d="1">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a5 5 0 0010 0V3"/><path d="M11 14v3a4 4 0 004 4h1"/><circle cx="18" cy="18" r="2.5"/></svg></div>
+      <h3>Κλινική εκτίμηση</h3>
+      <p>Αξιολογούμε την κατάσταση, εξηγούμε τι βλέπουμε και τι χρειάζεται. Χωρίς βιασύνη.</p>
+    </article><article class="svc-card rv" data-d="2">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A4 4 0 0112 7a4 4 0 017 3.5C19 15.5 12 20 12 20z"/></svg></div>
+      <h3>Παρακολούθηση</h3>
+      <p>Τακτικός έλεγχος με συνέχεια. Ξέρουμε το ιστορικό σου, δεν ξεκινάμε από την αρχή κάθε φορά.</p>
+    </article><article class="svc-card rv" data-d="3">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 3 10 2.5-5H21"/></svg></div>
+      <h3>Διαγνωστικός έλεγχος</h3>
+      <p>Εξετάσεις όπου χρειάζονται, με σαφή ερμηνεία των αποτελεσμάτων.</p>
+    </article><article class="svc-card rv" data-d="4">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9.5 12l1.8 1.8 3.4-3.4"/></svg></div>
+      <h3>Συνταγογράφηση</h3>
+      <p>Συνταγογράφηση όταν χρειάζεται, με ενημέρωση για αλληλεπιδράσεις και εναλλακτικές.</p>
+    </article><article class="svc-card rv" data-d="1">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4a2.5 2.5 0 015 0"/><path d="M9 10h6M9 14h6"/></svg></div>
+      <h3>Ενημέρωση ασθενούς</h3>
+      <p>Σου εξηγούμε τι σημαίνει κάθε εύρημα, σε γλώσσα που καταλαβαίνεις.</p>
+    </article><article class="svc-card rv" data-d="2">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div>
+      <h3>Επανέλεγχος</h3>
+      <p>Προετοιμασία φακέλου και υποστήριξη σε έλεγχο, με καθαρή τεκμηρίωση.</p>
+    </article>
+  </div>
 </div></section>
 
-<section id="ypiresies"><div class="wrap reveal"><span class="kicker">Υπηρεσίες</span><h2 style="margin-top:12px">Τι προσφέρουμε</h2>
-<div class="svc-grid stagger"><article class="svc"><span class="svc-n">01</span><h3>Διάγνωση</h3><p>Αξιολόγηση των συμπτωμάτων για στοχευμένη θεραπεία.</p></article><article class="svc"><span class="svc-n">02</span><h3>Παρακολούθηση</h3><p>Συνεχής παρακολούθηση της υγείας σας.</p></article><article class="svc"><span class="svc-n">03</span><h3>Συνταγογράφηση</h3><p>Συνταγές σύμφωνα με τις ανάγκες σας.</p></article><article class="svc"><span class="svc-n">04</span><h3>Συμβουλευτική</h3><p>Συμβουλές για την πρόληψη και διαχείριση ασθενειών.</p></article><article class="svc"><span class="svc-n">05</span><h3>Εργαστηριακές Εξετάσεις</h3><p>Εξέταση και ανάλυση εργαστηριακών αποτελεσμάτων.</p></article><article class="svc"><span class="svc-n">06</span><h3>Διαχείριση Χρόνιων Παθήσεων</h3><p>Στρατηγικές για την καλύτερη αντιμετώπιση χρόνιων προβλημάτων.</p></article></div></div></section>
+<section class="pband">
+  <div class="pband-bg" data-parallax data-speed=".18" style="background-image:url('img/mp-2.webp')"></div>
+  <div class="container pband-in">
+    <span class="eyebrow">Διαδικασία</span>
+    <h2>Πώς δουλεύουμε <span class="it">μαζί</span></h2>
+    <p>Από την πρώτη επαφή μέχρι την ολοκλήρωση, ξέρεις σε κάθε βήμα τι ακολουθεί.</p>
+    <div class="slider" data-slider>
+      <div class="slider-view"><div class="slider-track">
+        <div class="slide"><span class="sl-n">01</span><h3>Ραντεβού</h3><p>Τηλεφωνικά ή με φόρμα, κλείνεις σε λίγα λεπτά.</p></div><div class="slide"><span class="sl-n">02</span><h3>Ιστορικό</h3><p>Βλέπουμε ιστορικό και εξετάσεις πριν το ραντεβού.</p></div><div class="slide"><span class="sl-n">03</span><h3>Εξέταση</h3><p>Εξήγηση ευρημάτων και πλάνο με επόμενο βήμα.</p></div><div class="slide"><span class="sl-n">04</span><h3>Οδηγίες</h3><p>Επανέλεγχος όπου χρειάζεται, με συνέχεια.</p></div>
+        <div class="slide"><span class="sl-n">Υπηρεσία 01</span><h3>Κλινική εκτίμηση</h3><p>Αξιολογούμε την κατάσταση, εξηγούμε τι βλέπουμε και τι χρειάζεται. Χωρίς βιασύνη.</p></div><div class="slide"><span class="sl-n">Υπηρεσία 02</span><h3>Παρακολούθηση</h3><p>Τακτικός έλεγχος με συνέχεια. Ξέρουμε το ιστορικό σου, δεν ξεκινάμε από την αρχή κάθε φορά.</p></div><div class="slide"><span class="sl-n">Υπηρεσία 03</span><h3>Διαγνωστικός έλεγχος</h3><p>Εξετάσεις όπου χρειάζονται, με σαφή ερμηνεία των αποτελεσμάτων.</p></div><div class="slide"><span class="sl-n">Υπηρεσία 04</span><h3>Συνταγογράφηση</h3><p>Συνταγογράφηση όταν χρειάζεται, με ενημέρωση για αλληλεπιδράσεις και εναλλακτικές.</p></div>
+      </div></div>
+      <div class="slider-nav">
+        <button class="slider-btn" data-prev aria-label="Προηγούμενο"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="slider-btn" data-next aria-label="Επόμενο"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+        <div class="slider-dots" role="tablist"></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section class="dark" id="proseggisi"><div class="wrap reveal"><span class="kicker">Προσέγγιση</span><h2 style="color:var(--paper);margin-top:12px">Πώς δουλεύουμε</h2>
-<div class="steps stagger"><div class="step"><span class="step-n">01</span><h3>Κλείσιμο Ραντεβού</h3><p>Επικοινωνήστε μαζί μας για να κλείσετε ένα ραντεβού.</p></div><div class="step"><span class="step-n">02</span><h3>Αρχική Εξέταση</h3><p>Πραγματοποιούμε μια λεπτομερή αρχική εξέταση.</p></div><div class="step"><span class="step-n">03</span><h3>Σχεδιασμός Θεραπείας</h3><p>Δημιουργούμε ένα εξατομικευμένο πλάνο θεραπείας.</p></div><div class="step"><span class="step-n">04</span><h3>Επανάληψη και Παρακολούθηση</h3><p>Παρακολουθούμε την πρόοδο και κάνουμε προσαρμογές.</p></div></div></div></section>
+<section class="sec" id="iatreio"><div class="container">
+  <div class="about">
+    <div class="about-media rv"><img src="img/mp-3.webp" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π." loading="lazy" width="800" height="1000"></div>
+    <div class="about-txt rv" data-d="1">
+      <span class="eyebrow">Η επιχείρηση</span>
+      <h2>Άμεση, οργανωμένη εξυπηρέτηση</h2>
+      <p class="lead">ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. — Παθολόγος, Σαπφούς 18, 111 46 (Αγία Ειρήνη). Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p>
+      <ul class="checks">
+        <li><strong>Ραντεβού</strong> — Τηλεφωνικά ή με φόρμα, κλείνεις σε λίγα λεπτά.</li><li><strong>Ιστορικό</strong> — Βλέπουμε ιστορικό και εξετάσεις πριν το ραντεβού.</li><li><strong>Εξέταση</strong> — Εξήγηση ευρημάτων και πλάνο με επόμενο βήμα.</li><li><strong>Οδηγίες</strong> — Επανέλεγχος όπου χρειάζεται, με συνέχεια.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
 
-<section class="dark" style="padding-top:0"><div class="wrap reveal"><span class="kicker">Η διαδικασία</span><h2 style="color:var(--paper);margin-top:12px">Τέσσερα βήματα</h2>
-<div class="tl-grid stagger"><div class="tl"><div class="tl-top"><span class="tl-h">10′</span><span class="tl-n">01</span></div><h4>Υποδοχή</h4><p>Καλωσόρισμα και βασικά ερωτήματα.</p></div><div class="tl"><div class="tl-top"><span class="tl-h">20′</span><span class="tl-n">02</span></div><h4>Αξιολόγηση</h4><p>Πλήρης αξιολόγηση των συμπτωμάτων.</p></div><div class="tl"><div class="tl-top"><span class="tl-h">15′</span><span class="tl-n">03</span></div><h4>Συζήτηση</h4><p>Συζήτηση για τις επιλογές θεραπείας.</p></div><div class="tl"><div class="tl-top"><span class="tl-h">5′</span><span class="tl-n">04</span></div><h4>Συμπέρασμα</h4><p>Καθορισμός επόμενων βημάτων.</p></div></div></div></section>
+<section class="sec tst"><div class="container">
+  <div class="sec-head rv">
+    <span class="eyebrow">Τι λένε</span>
+    <h2>Εμπειρίες <span class="it">ασθενών</span></h2>
+  </div>
+  <div class="tst-track">
+    <figure class="tst-card"><blockquote>Άμεση εξυπηρέτηση και καθαρή ενημέρωση.</blockquote><figcaption>Μ. Κ.</figcaption></figure><figure class="tst-card"><blockquote>Τήρησαν την ώρα του ραντεβού.</blockquote><figcaption>Α. Π.</figcaption></figure><figure class="tst-card"><blockquote>Επαγγελματική αντιμετώπιση από την πρώτη επαφή.</blockquote><figcaption>Σ. Δ.</figcaption></figure>
+  </div>
+</div></section>
 
-<section id="gallery"><div class="wrap reveal"><span class="kicker">Ο χώρος</span><h2 style="margin-top:12px">Μια ματιά</h2>
-<div class="gallery"><button class="g-item g1" data-src="img/health-p01.jpg" aria-label="Φωτογραφία 1"><img src="img/health-p01.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 1" loading="eager"></button><button class="g-item g2" data-src="img/health-p02.jpg" aria-label="Φωτογραφία 2"><img src="img/health-p02.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 2" loading="eager"></button><button class="g-item g3" data-src="img/health-p03.jpg" aria-label="Φωτογραφία 3"><img src="img/health-p03.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 3" loading="eager"></button><button class="g-item g4" data-src="img/health-p04.jpg" aria-label="Φωτογραφία 4"><img src="img/health-p04.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 4" loading="lazy"></button><button class="g-item g5" data-src="img/health-p05.jpg" aria-label="Φωτογραφία 5"><img src="img/health-p05.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 5" loading="lazy"></button><button class="g-item g1" data-src="img/health-p06.jpg" aria-label="Φωτογραφία 6"><img src="img/health-p06.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 6" loading="lazy"></button><button class="g-item g2" data-src="img/health-p07.jpg" aria-label="Φωτογραφία 7"><img src="img/health-p07.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 7" loading="lazy"></button><button class="g-item g3" data-src="img/health-p08.jpg" aria-label="Φωτογραφία 8"><img src="img/health-p08.jpg" alt="ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. - φωτογραφία 8" loading="lazy"></button></div></div></section>
+<section class="sec" id="arthra" style="background:color-mix(in srgb,var(--soft) 40%,var(--paper))"><div class="container">
+  <div class="sec-head rv">
+    <span class="eyebrow">Ενημέρωση</span>
+    <h2>Χρήσιμα <span class="it">άρθρα</span></h2>
+  </div>
+  <div class="arts">
+    <article class="art rv" data-d="1">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4a2.5 2.5 0 015 0"/><path d="M9 10h6M9 14h6"/></svg></div>
+      <h3>Πότε χρειάζεται τακτικός έλεγχος</h3>
+      <p>Τα σημάδια που αξίζει να μη περάσεις στο «θα δω αργότερα».</p>
+    </article><article class="art rv" data-d="2">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/><path d="M7.5 15h9"/></svg></div>
+      <h3>Εξετάσεις: τι δείχνουν, τι όχι</h3>
+      <p>Πώς διαβάζονται τα αποτελέσματα και πότε επαναλαμβάνονται.</p>
+    </article><article class="art rv" data-d="3">
+      <div class="icon-disk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A4 4 0 0112 7a4 4 0 017 3.5C19 15.5 12 20 12 20z"/></svg></div>
+      <h3>Πρόληψη στην καθημερινότητα</h3>
+      <p>Μικρές αλλαγές με μετρήσιμο αποτέλεσμα στη μακροχρόνια εικόνα.</p>
+    </article>
+  </div>
+</div></section>
 
-<section style="background:var(--soft)"><div class="wrap reveal"><span class="kicker">Εντυπώσεις</span><h2 style="margin-top:12px">Τι λένε</h2>
-<div class="quotes stagger"><figure class="quote"><blockquote>"Άμεση εξυπηρέτηση και καθαρή ενημέρωση."</blockquote><figcaption>Μ. Κ.</figcaption></figure><figure class="quote"><blockquote>"Τήρησαν την ώρα του ραντεβού."</blockquote><figcaption>Α. Π.</figcaption></figure><figure class="quote"><blockquote>"Επαγγελματική αντιμετώπιση από την πρώτη επαφή."</blockquote><figcaption>Σ. Δ.</figcaption></figure></div><p class="demo-note">Ενδεικτικό περιεχόμενο - αντικαθίσταται με πραγματικές κριτικές.</p></div></section>
+<section class="sec" id="erotiseis"><div class="container">
+  <div class="sec-head rv" style="text-align:center;margin-inline:auto">
+    <span class="eyebrow" style="justify-content:center">Ερωτήσεις</span>
+    <h2>Συχνές <span class="it">ερωτήσεις</span></h2>
+  </div>
+  <div class="faqwrap rv">
+    <details open><summary>Χρειάζομαι παραπεμπτικό;</summary><p>Τηλεφωνήστε για επιβεβαίωση — απαντάμε τις εργάσιμες ώρες.</p></details><details><summary>Τι να έχω μαζί μου;</summary><p>Τηλεφωνήστε για επιβεβαίωση — απαντάμε τις εργάσιμες ώρες.</p></details><details><summary>Πόσο διαρκεί η επίσκεψη;</summary><p>Τηλεφωνήστε για επιβεβαίωση — απαντάμε τις εργάσιμες ώρες.</p></details><details><summary>Πώς κλείνω ραντεβού;</summary><p>Τηλεφωνήστε για επιβεβαίωση — απαντάμε τις εργάσιμες ώρες.</p></details>
+  </div>
+</div></section>
 
-<section id="faq"><div class="wrap reveal"><span class="kicker">Συχνές ερωτήσεις</span><h2 style="margin-top:12px">Πριν το ραντεβού</h2><div class="faq"><details open><summary>Πώς μπορώ να κλείσω ραντεβού;</summary><p>Μπορείτε να καλέσετε στο 210-1234567 ή να επισκεφθείτε την ιστοσελίδα μας.</p></details><details ><summary>Τι πρέπει να φέρω στο ραντεβού;</summary><p>Φέρτε όλα τα σχετικά ιατρικά έγγραφα και τη λίστα φαρμάκων σας.</p></details><details ><summary>Πόσο διαρκεί μια τυπική επίσκεψη;</summary><p>Μια τυπική επίσκεψη διαρκεί περίπου 45 λεπτά.</p></details><details ><summary>Προσφέρετε υπηρεσίες τηλεϊατρικής;</summary><p>Ναι, προσφέρουμε συμβουλευτικές μέσω τηλεϊατρικής.</p></details><details ><summary>Πώς γίνεται η παρακολούθηση;</summary><p>Η παρακολούθηση γίνεται μέσω τακτικών επισκέψεων και επικοινωνίας.</p></details></div></div></section>
+<section class="ctasec" id="epikoinonia"><div class="container">
+  <div class="ctagrid">
+    <div>
+      <span class="eyebrow" style="color:color-mix(in srgb,var(--paper) 70%,var(--accent2))">Επικοινωνία</span>
+      <h2>Επικοινωνία</h2>
+      <p>Τηλεφωνήστε ή συμπληρώστε τα στοιχεία σας. Απαντάμε με σαφήνεια και χωρίς καθυστέρηση.</p>
+      <a class="btn btn-solid" href="#epikoinonia" style="background:var(--paper);color:var(--ink)">Επικοινωνία</a>
+    </div>
+    <div class="idbar">
+      <div><b>Διεύθυνση</b><span>Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι</span></div>
+      
+      <div><b>Ειδικότητα</b><span>Παθολόγος</span></div>
+      <div><b>Χάρτης</b><span><a href="https://www.google.com/maps/search/%CE%9A%CE%91%CE%9D%CE%95%CE%9B%CE%9B%CE%9F%CE%A3%20%CE%A3%CE%A0%CE%A5%CE%A1%CE%99%CE%94%CE%A9%CE%9D%20%CE%A0.%20%CE%A3%CE%B1%CF%80%CF%86%CE%BF%CF%8D%CF%82%2018%2C%20111%2046%20(%CE%91%CE%B3%CE%AF%CE%B1%20%CE%95%CE%B9%CF%81%CE%AE%CE%BD%CE%B7)%2C%20%CE%93%CE%B1%CE%BB%CE%AC%CF%84%CF%83%CE%B9" target="_blank" rel="nofollow noopener" style="color:inherit;text-decoration:underline">Άνοιγμα στους χάρτες</a></span></div>
+    </div>
+  </div>
+</div></section>
 
-<section class="contact" id="epikoinonia"><div class="wrap reveal"><span class="kicker">Επικοινωνία</span><h2 style="color:var(--paper);margin-top:12px">Επικοινωνία</h2>
-<div class="cgrid"><div>
-  <p style="color:color-mix(in srgb,var(--paper) 78%,transparent)">Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι<br></p>
-  <div class="map" style="margin-top:22px"><iframe src="https://www.google.com/maps?q=%CE%A3%CE%B1%CF%80%CF%86%CE%BF%CF%8D%CF%82%2018%2C%20111%2046%20(%CE%91%CE%B3%CE%AF%CE%B1%20%CE%95%CE%B9%CF%81%CE%AE%CE%BD%CE%B7)%2C%20%CE%93%CE%B1%CE%BB%CE%AC%CF%84%CF%83%CE%B9&output=embed" loading="lazy" title="Χάρτης"></iframe></div>
-</div>
-<form id="f" novalidate>
-  <div><label for="n">Ονοματεπώνυμο</label><input id="n" name="name" required autocomplete="name"></div>
-  <div><label for="p">Τηλέφωνο</label><input id="p" name="phone" required inputmode="tel" autocomplete="tel"></div>
-  <div><label for="m">Μήνυμα</label><textarea id="m" name="message" rows="4" placeholder="Τι σας εξυπηρετεί; (προαιρετικό)"></textarea></div>
-  <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px">
-  <button class="send" type="submit">Αποστολή αιτήματος</button>
-  <p id="st" style="font-size:.82rem;color:color-mix(in srgb,var(--paper) 65%,transparent)" role="status"></p>
-</form></div></div></section>
-
-<footer><div class="wrap frow">
-  <span>© <span id="y"></span> ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. · Παθολόγος</span>
-  <span><a href="credits.html" style="text-decoration:none">Πηγές φωτογραφιών</a> · Demo - AION Web Solutions</span>
+<footer><div class="container">
+  <span>ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. · Παθολόγος · Σαπφούς 18, 111 46 (Αγία Ειρήνη), Γαλάτσι</span>
+  <span>Demo — <a href="https://aionweb.gr" rel="noopener">AION Web Solutions</a></span>
 </div></footer>
-<a class="callbar" href="#epikoinonia">Επικοινωνία</a>
-<div class="lb" id="lb"><button aria-label="Κλείσιμο">×</button><img alt=""></div>
+
+
 <script>
 (function(){
-  var d=document; d.getElementById('y').textContent=new Date().getFullYear();
-  var slides=[].slice.call(d.querySelectorAll('.slide')), dots=[].slice.call(d.querySelectorAll('.dots button')), i=0, t;
-  function go(n){slides[i].classList.remove('on');dots[i].classList.remove('on');i=n;slides[i].classList.add('on');dots[i].classList.add('on');}
-  function loop(){t=setInterval(function(){go((i+1)%slides.length)},6000)}
-  dots.forEach(function(b,k){b.addEventListener('click',function(){clearInterval(t);go(k);loop()})});
-  var hero=d.querySelector('.hero');
-  hero.addEventListener('mouseenter',function(){clearInterval(t)});
-  hero.addEventListener('mouseleave',loop);
-  if(slides.length>1) loop();
-  // parallax (ήπιο 0.12x, hero)
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var px=function(){var y=window.scrollY;if(y<window.innerHeight){[].slice.call(d.querySelectorAll('.slide img')).forEach(function(im){im.style.transform='translateY('+(y*0.12)+'px) scale(1.02)'})}};window.addEventListener('scroll',px,{passive:true});}
-  var about=[].slice.call(d.querySelectorAll('#aboutMedia img')), ai=0;
-  if(about.length>1) setInterval(function(){about[ai].classList.remove('on');ai=(ai+1)%about.length;about[ai].classList.add('on')},4000);
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
-  [].slice.call(d.querySelectorAll('.reveal,.stagger')).forEach(function(el){io.observe(el)});
-  // burger menu (mobile)
-  var bg=d.getElementById('burger'), mdw=d.getElementById('mdrawer');
-  function mclose(){bg.setAttribute('aria-expanded','false');mdw.classList.remove('on')}
-  bg.addEventListener('click',function(){var open=bg.getAttribute('aria-expanded')==='true';bg.setAttribute('aria-expanded',String(!open));mdw.classList.toggle('on',!open)});
-  [].slice.call(mdw.querySelectorAll('a')).forEach(function(a){a.addEventListener('click',mclose)});
-  d.addEventListener('keydown',function(e){if(e.key==='Escape')mclose()});
-  window.addEventListener('resize',function(){if(window.innerWidth>820)mclose()});
-  var lb=d.getElementById('lb'), lbImg=lb.querySelector('img');
-  d.querySelectorAll('.g-item').forEach(function(b){b.addEventListener('click',function(){lbImg.src=b.dataset.src;lb.classList.add('on')})});
-  lb.addEventListener('click',function(e){if(e.target!==lbImg)lb.classList.remove('on')});
-  d.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
-  d.querySelectorAll('details').forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.querySelectorAll('details').forEach(function(o){if(o!==x)o.open=false})})});
-  // testimonials carousel (mobile, autoplay 5s)
-  var qq=d.querySelector('.quotes');
-  if(qq && matchMedia('(max-width:900px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){
-    var qi=0, qs=qq.children, qt;
-    function qgo(n){qi=(n+qs.length)%qs.length;qq.scrollTo({left:qs[qi].offsetLeft-qq.offsetLeft,behavior:'smooth'})}
-    function qloop(){qt=setInterval(function(){qgo(qi+1)},5000)}
-    qloop();
-    qq.addEventListener('mouseenter',function(){clearInterval(qt)});
-    qq.addEventListener('mouseleave',qloop);
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ── Reveal on scroll ── */
+  var rvs = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: .12, rootMargin: '0px 0px -8% 0px' });
+    rvs.forEach(function(el){ io.observe(el); });
+  } else {
+    rvs.forEach(function(el){ el.classList.add('in'); });
   }
-  var f=d.getElementById('f'), st=d.getElementById('st');
-  f.addEventListener('submit',async function(e){e.preventDefault();st.textContent='';
-    var n=f.name.value.trim(),p=f.phone.value.trim(),m=f.message.value.trim();
-    if(f._honey.value)return;
-    if(n.length<2){st.textContent='Συμπληρώστε το όνομά σας.';return}
-    if(!/^[0-9+()\s-]{8,}$/.test(p)){st.textContent='Συμπληρώστε έγκυρο τηλέφωνο.';return}
-    st.textContent='Αποστολή...';
-    try{var r=await fetch('https://formsubmit.co/ajax/info@aionweb.gr',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'Νέο αίτημα - ΚΑΝΕΛΛΟΣ ΣΠΥΡΙΔΩΝ Π. (demo)',name:n,phone:p,message:m,_template:'table'})});
-      if(!r.ok)throw 0;st.textContent='Το αίτημα στάλθηκε. Θα επικοινωνήσουμε.';f.reset();
-    }catch(x){st.textContent='Δεν ολοκληρώθηκε. Καλέστε τηλεφωνικά.'}
+
+  /* ── Μαρκίζα: διπλασιασμός ── */
+  document.querySelectorAll('.marquee-track').forEach(function(t){
+    if (t.dataset.dup) return;
+    t.dataset.dup = '1';
+    t.innerHTML = t.innerHTML + t.innerHTML;
   });
+
+  /* ── Sticky nav shadow ── */
+  var nav = document.querySelector('.nav');
+  if (nav) {
+    var onScroll = function(){ nav.classList.toggle('scrolled', window.scrollY > 12); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ── Παράλλαξη ── */
+  var pbs = [].slice.call(document.querySelectorAll('.pband-bg, [data-parallax]'));
+  if (pbs.length && !reduce) {
+    var raf = null;
+    var tick = function(){
+      var vh = window.innerHeight;
+      pbs.forEach(function(el){
+        var r = el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) return;
+        var speed = parseFloat(el.dataset.speed || '.14');
+        var offset = (r.top + r.height / 2 - vh / 2) * speed;
+        el.style.transform = 'translate3d(0,' + (-offset).toFixed(2) + 'px,0)';
+      });
+      raf = null;
+    };
+    window.addEventListener('scroll', function(){ if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+    window.addEventListener('resize', tick);
+    tick();
+  }
+
+  /* ── Slider: βελάκια, dots, drag ── */
+  document.querySelectorAll('[data-slider]').forEach(function(root){
+    var view = root.querySelector('.slider-view');
+    var track = root.querySelector('.slider-track');
+    var prev = root.querySelector('[data-prev]');
+    var next = root.querySelector('[data-next]');
+    var dotsWrap = root.querySelector('.slider-dots');
+    if (!view || !track) return;
+
+    var slides = [].slice.call(track.children);
+    if (!slides.length) return;
+
+    var index = 0;
+    function stepWidth(){
+      var s = slides[0].getBoundingClientRect().width;
+      var gap = parseFloat(getComputedStyle(track).gap || '16');
+      return s + gap;
+    }
+    function perView(){
+      return Math.max(1, Math.floor(view.getBoundingClientRect().width / stepWidth()));
+    }
+    function maxIndex(){ return Math.max(0, slides.length - perView()); }
+
+    if (dotsWrap) {
+      dotsWrap.innerHTML = '';
+      for (var i = 0; i <= maxIndex(); i++) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('aria-label', 'Θέση ' + (i + 1));
+        b.addEventListener('click', (function(n){ return function(){ go(n); }; })(i));
+        dotsWrap.appendChild(b);
+      }
+    }
+
+    function render(){
+      track.style.transform = 'translate3d(' + (-index * stepWidth()) + 'px,0,0)';
+      if (prev) prev.disabled = index <= 0;
+      if (next) next.disabled = index >= maxIndex();
+      if (dotsWrap) {
+        [].slice.call(dotsWrap.children).forEach(function(d, n){ d.classList.toggle('on', n === index); });
+      }
+    }
+    function go(n){ index = Math.max(0, Math.min(n, maxIndex())); render(); }
+
+    if (prev) prev.addEventListener('click', function(){ go(index - 1); });
+    if (next) next.addEventListener('click', function(){ go(index + 1); });
+
+    // drag / swipe
+    var startX = 0, dragging = false, moved = 0;
+    view.addEventListener('pointerdown', function(e){ dragging = true; startX = e.clientX; moved = 0; track.style.transition = 'none'; });
+    window.addEventListener('pointermove', function(e){
+      if (!dragging) return;
+      moved = e.clientX - startX;
+      track.style.transform = 'translate3d(' + (-index * stepWidth() + moved) + 'px,0,0)';
+    });
+    window.addEventListener('pointerup', function(){
+      if (!dragging) return;
+      dragging = false;
+      track.style.transition = '';
+      if (Math.abs(moved) > stepWidth() * 0.18) go(index + (moved < 0 ? 1 : -1));
+      else render();
+    });
+
+    // auto-advance (απαλό)
+    if (!reduce) {
+      var timer = setInterval(function(){
+        if (document.hidden) return;
+        go(index >= maxIndex() ? 0 : index + 1);
+      }, 6500);
+      root.addEventListener('mouseenter', function(){ clearInterval(timer); });
+    }
+
+    window.addEventListener('resize', render);
+    render();
+  });
+
+  /* ── Burger: mobile drawer ── */
+  var burger = document.querySelector('.burger');
+  if (burger) {
+    burger.addEventListener('click', function(){
+      var open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      var drawer = document.getElementById('drawer');
+      if (drawer) drawer.classList.toggle('on', !open);
+    });
+  }
 })();
 </script>
 </body></html>
